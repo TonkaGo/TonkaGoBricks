@@ -5,6 +5,10 @@ a `brick.json` manifest and a `render.html` view template — no code
 needed. See `docs/bricks.md` in the core repository for the manifest
 contract and template functions.
 
+The gallery supports an optional asset-folder setting and a background
+select. A selected folder supplies its direct image children; without a
+folder, the existing manual image list remains in use.
+
 ## Usage in a client project
 
 Reference this repository from your project, either as a git submodule
