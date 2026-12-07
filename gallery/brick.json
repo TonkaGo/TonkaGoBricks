@@ -3,5 +3,12 @@
   "label": "Bildergalerie",
   "fields": [
     { "name": "asset_ids", "type": "assetlist", "label": "Bilder" }
+  ],
+  "settings": [
+    { "name": "folder_id", "type": "asset_folder", "label": "Bilderordner" },
+    { "name": "color", "type": "select", "label": "Hintergrund", "options": [
+      { "value": "light", "label": "Hell" },
+      { "value": "dark", "label": "Dunkel" }
+    ] }
   ]
 }
