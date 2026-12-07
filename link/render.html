@@ -1,1 +1,1 @@
-<p class="tonkago-link"><a href="{{ .target }}">{{ .label }}</a></p>
+<p class="tonkago-link"><a href="{{ .target }}">{{ if ._tonkago_editmode }}<span data-tonkago-brick-field="label">{{ .label }}</span>{{ else }}{{ .label }}{{ end }}</a></p>

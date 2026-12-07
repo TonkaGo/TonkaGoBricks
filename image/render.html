@@ -1,8 +1,8 @@
 {{ if .asset_url }}
 <figure class="tonkago-image">
-  <img src="{{ .asset_url }}" alt="{{ .caption }}" style="max-width:100%">
-  {{ if .caption }}<figcaption>{{ .caption }}</figcaption>{{ end }}
+  <img src="{{ .asset_url }}" alt="{{ .caption }}" style="max-width:100%"{{ if ._tonkago_editmode }} data-tonkago-brick-asset="asset_id" data-tonkago-brick-alt="caption"{{ end }}>
+  {{ if or .caption ._tonkago_editmode }}<figcaption{{ if ._tonkago_editmode }} data-tonkago-brick-field="caption"{{ end }}>{{ .caption }}</figcaption>{{ end }}
 </figure>
 {{ else }}
-<p class="tonkago-empty">Kein Bild gewählt.</p>
+<p class="tonkago-empty"{{ if ._tonkago_editmode }} data-tonkago-brick-empty="asset_id"{{ end }}>Kein Bild gewählt.</p>
 {{ end }}
