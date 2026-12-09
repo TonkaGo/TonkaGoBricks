@@ -1,6 +1,7 @@
-{{ if .asset_url }}
+{{ if .asset_thumbnail }}
+<style>.tonkago-image img { max-width: 100%; }</style>
 <figure class="tonkago-image">
-  <img src="{{ .asset_url }}" alt="{{ .caption }}" style="max-width:100%">
+  {{ .asset_thumbnail }}
   {{ if .caption }}<figcaption>{{ .caption }}</figcaption>{{ end }}
 </figure>
 {{ else }}

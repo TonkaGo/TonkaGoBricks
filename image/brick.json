@@ -5,5 +5,8 @@
   "fields": [
     { "name": "asset_id", "type": "asset", "label": "Bild" },
     { "name": "caption", "type": "input", "label": "Bildunterschrift" }
+  ],
+  "settings": [
+    { "name": "thumbnail", "type": "thumbnail", "label": "Thumbnail" }
   ]
 }
