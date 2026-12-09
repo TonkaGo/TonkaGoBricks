@@ -1,3 +1,15 @@
+{{ if .editmode }}
+<span data-tonkago-editable="asset_id" data-tonkago-type="image" {{ if .asset_id }}data-tonkago-value="{{.asset_id}}"{{ end }} {{ if .tonkago_payload }}data-tonkago-data='{{ .tonkago_payload }}'{{ end }}>
+  {{ if .asset_thumbnail }}
+  <figure class="tonkago-image">
+    {{ .asset_thumbnail }}
+    {{ if .caption }}<figcaption>{{ .caption }}</figcaption>{{ end }}
+  </figure>
+  {{ else }}
+  <p class="tonkago-empty">Kein Bild gewählt.</p>
+  {{ end }}
+</span>
+{{ else }}
 {{ if .asset_thumbnail }}
 <style>.tonkago-image img { max-width: 100%; }</style>
 <figure class="tonkago-image">
@@ -6,4 +18,5 @@
 </figure>
 {{ else }}
 <p class="tonkago-empty">Kein Bild gewählt.</p>
+{{ end }}
 {{ end }}

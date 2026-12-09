@@ -1,1 +1,5 @@
+{{ if .editmode }}
+<div class="tonkago-richtext" data-tonkago-editable="text" data-tonkago-type="wysiwyg" data-tonkago-value="{{ .text }}" data-tonkago-placeholder="Text">{{ html .text }}</div>
+{{ else }}
 <div class="tonkago-richtext">{{ html .text }}</div>
+{{ end }}
