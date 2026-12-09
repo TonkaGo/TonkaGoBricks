@@ -1,1 +1,5 @@
+{{ if .editmode }}
+<h2 data-tonkago-editable="text" data-tonkago-type="input" data-tonkago-value="{{ .text }}" data-tonkago-placeholder="Text">{{ .text }}</h2>
+{{ else }}
 <h2>{{ .text }}</h2>
+{{ end }}
