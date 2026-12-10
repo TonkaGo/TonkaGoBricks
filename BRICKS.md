@@ -168,7 +168,7 @@ Für die reine Asset-Ordnerauswahl bleibt `asset_folder` verfügbar.
 `html/template` mit `{{ . }}` = Brick-Daten:
 
 - `{{ .text }}` — Feldwert, automatisch HTML-escaped
-- `{{ html .text }}` — Feldwert als rohes HTML (für wysiwyg)
+- `{{ html .text }}` — Feldwert als rohes HTML (für wysiwyg) — nur für wysiwyg-Feldwerte; der Renderer sanitisiert diese Werte zusätzlich bei der Ausgabe. Eingabefelder niemals durch `html` schleusen (XSS).
 - Bild- und Link-Ausgabe werden ausdrücklich über `.Doc` aufgerufen; aus
   Feldnamen wie `asset_id` werden keine Ausgabevariablen mehr abgeleitet.
 
