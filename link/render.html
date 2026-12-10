@@ -1,7 +1,1 @@
-{{ if .tonkago_link_html }}
-<p class="tonkago-link">{{ .tonkago_link_html }}</p>
-{{ else if .editmode }}
-<p class="tonkago-link"><span data-tonkago-editable="label" data-tonkago-type="input" data-tonkago-value="{{ .label }}" data-tonkago-placeholder="Beschriftung">{{ .label }}</span> <span data-tonkago-editable="target" data-tonkago-type="input" data-tonkago-value="{{ .target }}" data-tonkago-placeholder="Ziel-URL">{{ .target }}</span></p>
-{{ else }}
-<p class="tonkago-link"><a href="{{ .target }}">{{ .label }}</a></p>
-{{ end }}
+<p class="tonkago-link">{{ .Doc.Editable.Link "label" (dict "class" "tonkago-link" "flat" true) }}</p>

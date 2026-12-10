@@ -1,12 +1,13 @@
 {
   "key": "image",
-  "label": "Bild",
-  "description": "Asset-Bild mit optionaler Bildunterschrift.",
+  "label": "Image",
+  "description": "Asset image with an optional caption.",
   "fields": [
-    { "name": "asset_id", "type": "asset", "label": "Bild" },
-    { "name": "caption", "type": "input", "label": "Bildunterschrift" }
+    { "name": "asset_id", "type": "asset", "label": "Image", "allowed_asset_types": ["image"] },
+    { "name": "caption", "type": "input", "label": "Caption" }
   ],
   "settings": [
-    { "name": "thumbnail", "type": "thumbnail", "label": "Thumbnail" }
+    { "name": "thumbnail", "type": "thumbnail", "label": "Thumbnail" },
+    { "name": "upload_folder_id", "type": "asset_folder", "label": "Upload folder" }
   ]
 }

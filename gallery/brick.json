@@ -1,14 +1,14 @@
 {
   "key": "gallery",
-  "label": "Bildergalerie",
+  "label": "Image gallery",
   "fields": [
-    { "name": "asset_ids", "type": "assetlist", "label": "Bilder" }
+    { "name": "asset_ids", "type": "assetlist", "label": "Images", "allowed_asset_types": ["image"] }
   ],
   "settings": [
-    { "name": "folder_id", "type": "asset_folder", "label": "Bilderordner" },
-    { "name": "color", "type": "select", "label": "Hintergrund", "options": [
-      { "value": "light", "label": "Hell" },
-      { "value": "dark", "label": "Dunkel" }
+    { "name": "folder_id", "type": "asset_folder", "label": "Image folder", "recursive": true },
+    { "name": "color", "type": "select", "label": "Background", "options": [
+      { "value": "light", "label": "Light" },
+      { "value": "dark", "label": "Dark" }
     ] },
     { "name": "thumbnail", "type": "thumbnail", "label": "Thumbnail" }
   ]

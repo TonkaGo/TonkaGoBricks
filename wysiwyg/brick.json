@@ -1,0 +1,8 @@
+{
+  "key": "wysiwyg",
+  "label": "WYSIWYG",
+  "description": "Formatted text using the shared Studio WYSIWYG editor.",
+  "fields": [
+    { "name": "text", "type": "wysiwyg", "label": "Text" }
+  ]
+}
