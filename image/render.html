@@ -1,21 +1,3 @@
-{{ if .editmode }}
-<span data-tonkago-editable="asset_id" data-tonkago-type="image" data-tonkago-thumbnail="{{ if .thumbnail }}{{ .thumbnail }}{{ else }}thumb{{ end }}" {{ if .asset_languages }}data-tonkago-languages="{{ .asset_languages }}"{{ end }} {{ if .asset_alt }}data-tonkago-asset-alt="{{ .asset_alt }}"{{ end }} {{ if .asset_id }}data-tonkago-value="{{.asset_id}}"{{ end }} {{ if .tonkago_payload }}data-tonkago-data='{{ .tonkago_payload }}'{{ end }}>
-  {{ if .asset_thumbnail }}
-  <figure class="tonkago-editable-image">
-    {{ .asset_thumbnail }}
-    {{ if .caption }}<figcaption>{{ .caption }}</figcaption>{{ end }}
-  </figure>
-  {{ else }}
-  <p class="tonkago-empty">Kein Bild gewählt.</p>
-  {{ end }}
-</span>
-{{ else }}
-{{ if .asset_thumbnail }}
-<figure class="tonkago-editable-image">
-  {{ .asset_thumbnail }}
-  {{ if .caption }}<figcaption>{{ .caption }}</figcaption>{{ end }}
-</figure>
-{{ else }}
-<p class="tonkago-empty">Kein Bild gewählt.</p>
-{{ end }}
-{{ end }}
+{{ $thumbnail := "thumb" }}
+{{ if .thumbnail }}{{ $thumbnail = .thumbnail }}{{ end }}
+{{ .Doc.Editable.Image "asset_id" (dict "thumbnail" $thumbnail "uploadFolderID" .upload_folder_id "flat" true) }}

@@ -2,8 +2,9 @@
 
 Starter set of TonkaGo bricks (area extensions). A brick is a folder with
 a `brick.json` manifest and a `render.html` view template — no code
-needed. See `docs/bricks.md` in the core repository for the manifest
-contract and template functions.
+needed. See [BRICKS.md](BRICKS.md) for the manifest contract
+and brick templates. The core repository documents
+[editables](https://github.com/TonkaGo/TonkaGoCore/blob/main/docs/editables.md).
 
 ## Usage in a client project
 
@@ -22,3 +23,7 @@ Point `TONKAGO_BRICKS_DIR` at the folder (default in the skeleton:
 `./templates/areas`) and reload extensions in the studio
 (Verwaltung → Erweiterungen neu laden) after changes — no restart
 needed. The core never overwrites existing brick folders.
+
+The `wysiwyg` brick is a minimal example of a brick field using the same
+inline WYSIWYG editor as `.Doc.Editable.Wysiwyg`; `richtext` remains available as
+the existing equivalent example.

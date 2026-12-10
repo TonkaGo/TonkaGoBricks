@@ -2,7 +2,7 @@
   "key": "link",
   "label": "Link",
   "fields": [
-    { "name": "label", "type": "input", "label": "Beschriftung" },
-    { "name": "target", "type": "input", "label": "Ziel-URL" }
+    { "name": "label", "type": "input", "label": "Label" },
+    { "name": "target", "type": "input", "label": "Target URL" }
   ]
 }
