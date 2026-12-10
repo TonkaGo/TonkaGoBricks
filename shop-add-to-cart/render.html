@@ -1,5 +1,7 @@
 {{ $cartPath := "../warenkorb" }}
-{{ if .cart_path }}{{ $cartPath = .cart_path }}{{ end }}
+{{/* Only relative same-origin targets: editors must not be able to
+     POST visitor data to a foreign host (editor-controlled field). */}}
+{{ if and .cart_path (not (contains .cart_path "://")) (not (contains .cart_path "//")) }}{{ $cartPath = .cart_path }}{{ end }}
 {{ $label := "Add to cart" }}
 {{ if .button_label }}{{ $label = .button_label }}{{ end }}
 <div class="tonkago-shop-add-to-cart">
