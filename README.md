@@ -19,10 +19,15 @@ git submodule add https://github.com/TonkaGo/TonkaGoBricks.git templates/areas
 cp -r TonkaGoBricks/* templates/areas/
 ```
 
-Point `TONKAGO_BRICKS_DIR` at the folder (default in the skeleton:
-`./templates/areas`) and reload extensions in the studio
-(Verwaltung → Erweiterungen neu laden) after changes — no restart
-needed. The core never overwrites existing brick folders.
+Point `TONKAGO_BRICKS_DIR` at the folder and reload extensions in the
+studio (Verwaltung → Erweiterungen neu laden) after changes — no
+restart needed. The core never overwrites existing brick folders.
+
+This repository ships only the starter set (`image`, `headline`,
+`richtext`, `link`, `gallery`, `wysiwyg`). Bundle-specific bricks
+(shop, newsletter signup) ship inside their bundles' binaries; a
+project folder with the same key overrides the bundle brick — see
+`BRICKS.md` §Bundle-Bricks.
 
 The `wysiwyg` brick is a minimal example of a brick field using the same
 inline WYSIWYG editor as `.Doc.Editable.Wysiwyg`; `richtext` remains available as

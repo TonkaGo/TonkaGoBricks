@@ -22,6 +22,23 @@ Das Brick-Starterset wird separat bereitgestellt; der Core schreibt keine
 Bricks in `TONKAGO_BRICKS_DIR`. Betreiber können die Erweiterungen frei
 ändern, löschen und ergänzen.
 
+## Bundle-Bricks und Projekt-Override
+
+Einige Bricks gehören zu einem Bundle und werden **im Binary**
+mitgeliefert statt auf Disk (Shop: `shop-product-list`, `shop-cart`,
+`shop-add-to-cart`; Newsletter: `newsletter-signup`). Die
+Lade-Reihenfolge ist: Bundle-Bricks zuerst, dann die Disk-Ordner aus
+`TONKAGO_BRICKS_DIR` — ein Ordner mit demselben Schlüssel
+**überschreibt** den Bundle-Brick vollständig (Manifest, Template,
+CSS/JS); löscht man den Ordner, greift wieder der Bundle-Brick.
+Deklarierte CSS/JS-Dateien werden über `/brick-assets/<key>/<file>`
+zuerst von Disk, dann aus der Bundle-Herkunft ausgeliefert.
+
+Dieses Repository enthält nur das **Starter-Set** (`image`, `headline`,
+`richtext`, `link`, `gallery`, `wysiwyg`) als reine Disk-Erweiterungen;
+es ist kein Bundle und wird vom Projekt als `TONKAGO_BRICKS_DIR`
+eingebunden.
+
 Die eigenständige Editable-Referenz befindet sich im
 [Core-Repository](https://github.com/TonkaGo/TonkaGoCore/blob/main/docs/editables.md).
 Auch Brick-Templates können `.Doc.Translation.Translate "Text"` beziehungsweise
