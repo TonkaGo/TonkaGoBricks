@@ -3,13 +3,33 @@
   "label": "Raster (Grid)",
   "description": "Zweispaltiges oder Dreispaltiges Raster mit optionaler Reihenfolge-Änderung auf Mobilgeräten (nach Vorbild des ReferenceCMS-Grid-Areabricks).",
   "fields": [
-    { "name": "inner", "type": "area", "label": "Raster-Inhalt" },
-    { "name": "layout", "type": "select", "label": "Aufteilung", "options": [
-      { "value": "1-2", "label": "1 / 2 Spalten" },
-      { "value": "1-3", "label": "1 / 3 Spalten" },
-      { "value": "1-3-left", "label": "1 / 3 links gross" },
-      { "value": "1-3-right", "label": "1 / 3 rechts gross" }
-    ] },
-    { "name": "change_order_mobile", "type": "checkbox", "label": "Reihenfolge mobil ändern" }
+    {
+      "name": "layout",
+      "type": "select",
+      "label": "Aufteilung",
+      "options": [
+        {
+          "value": "1-2",
+          "label": "1 / 2 Spalten"
+        },
+        {
+          "value": "1-3",
+          "label": "1 / 3 Spalten"
+        },
+        {
+          "value": "1-3-left",
+          "label": "1 / 3 links gross"
+        },
+        {
+          "value": "1-3-right",
+          "label": "1 / 3 rechts gross"
+        }
+      ]
+    },
+    {
+      "name": "change_order_mobile",
+      "type": "checkbox",
+      "label": "Reihenfolge mobil ändern"
+    }
   ]
 }
