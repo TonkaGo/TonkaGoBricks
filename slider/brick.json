@@ -1,0 +1,9 @@
+{
+  "key": "slider",
+  "label": "Bild-Slider",
+  "description": "Bilderserie aus einer Asset-Ordner-Auswahl (nach Vorbild des Pimcore-ImageSlider-Areabricks); ohne Ordner leer.",
+  "fields": [
+    { "name": "folder_id", "type": "asset", "label": "Bild-Ordner" },
+    { "name": "asset_ids", "type": "assetlist", "label": "Bilder (Alternative zum Ordner)" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "key": "video",
+  "label": "Video",
+  "description": "Video-Asset mit optionaler Höhe (nach Vorbild des Pimcore-Video-Areabricks).",
+  "fields": [
+    { "name": "asset_id", "type": "asset", "label": "Video" },
+    { "name": "height", "type": "number", "label": "Höhe (px, optional)" }
+  ]
+}
