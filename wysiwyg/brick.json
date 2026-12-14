@@ -1,0 +1,8 @@
+{
+  "key": "wysiwyg",
+  "label": "Text (WYSIWYG)",
+  "description": "Formatierter Text mit Inline-Editor.",
+  "fields": [
+    { "name": "text", "type": "wysiwyg", "label": "Text" }
+  ]
+}
