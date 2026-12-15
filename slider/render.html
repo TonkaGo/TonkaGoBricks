@@ -2,6 +2,6 @@
 <div class="tonkago-slider" style="display:flex;overflow-x:auto;gap:8px">
   {{ range .asset_urls }}<img src="{{ . }}" alt="" style="max-width:100%;height:auto">{{ end }}
 </div>
-{{ else }}
+{{ else if .editmode }}
 <p class="tonkago-empty">Keine Bilder gewählt.</p>
 {{ end }}
