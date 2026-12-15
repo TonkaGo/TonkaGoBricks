@@ -1,7 +1,7 @@
 {
   "key": "grid",
   "label": "Raster (Grid)",
-  "description": "Zweispaltiges oder Dreispaltiges Raster mit optionaler Reihenfolge-Änderung auf Mobilgeräten (nach Vorbild des Pimcore-Grid-Areabricks).",
+ "description": "Zweispaltiges oder Dreispaltiges Raster mit optionaler Reihenfolge-Änderung auf Mobilgeräten.",
   "fields": [
     {
       "name": "layout",
