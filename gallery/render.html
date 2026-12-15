@@ -3,6 +3,4 @@
 <div class="tonkago-gallery" style="display:flex;flex-wrap:wrap;gap:8px">
   {{ range $images }}<div class="tonkago-gallery-item">{{ . }}</div>{{ end }}
 </div>
-{{ else if .editmode }}
-<p class="tonkago-empty">Keine Bilder gewählt.</p>
 {{ end }}
