@@ -1,7 +1,7 @@
 {
   "key": "slider",
   "label": "Bild-Slider",
-  "description": "Bilderserie aus den Brick-Einstellungen: Bild-Ordner (asset_folder) oder explizite Bildauswahl (assetlist), nach Vorbild des ReferenceCMS-ImageSlider-Areabricks; ohne Auswahl leer.",
+ "description": "Bilderserie aus den Brick-Einstellungen: Bild-Ordner (asset_folder) oder explizite Bildauswahl (assetlist), nach Vorbild des Editor-ImageSlider-Areabricks; ohne Auswahl leer.",
   "settings": [
     { "name": "folder_id", "type": "asset_folder", "label": "Bild-Ordner" },
     { "name": "asset_ids", "type": "assetlist", "label": "Bilder (Alternative zum Ordner)", "allowed_asset_types": ["image"] },
