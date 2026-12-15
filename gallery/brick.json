@@ -3,5 +3,9 @@
   "label": "Bildergalerie",
   "fields": [
     { "name": "asset_ids", "type": "assetlist", "label": "Bilder" }
+  ],
+  "settings": [
+    { "name": "folder_id", "type": "asset_folder", "label": "Bilderordner" },
+    { "name": "thumbnail", "type": "thumbnail", "label": "Vorschaubild" }
   ]
 }
