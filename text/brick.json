@@ -1,0 +1,8 @@
+{
+  "key": "text",
+  "label": "Text",
+  "description": "Absatz mit einfachem Text.",
+  "fields": [
+    { "name": "text", "type": "textarea", "label": "Text" }
+  ]
+}
