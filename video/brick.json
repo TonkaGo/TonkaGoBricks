@@ -1,9 +1,8 @@
 {
   "key": "video",
   "label": "Video",
- "description": "Video-Asset mit optionaler Höhe.",
+  "description": "Video-Asset mit Vorschaubild aus den Video-Thumbnails.",
   "fields": [
-    { "name": "asset_id", "type": "asset", "label": "Video" },
-    { "name": "height", "type": "number", "label": "Höhe (px, optional)" }
+    { "name": "asset_id", "type": "asset", "label": "Video" }
   ]
 }

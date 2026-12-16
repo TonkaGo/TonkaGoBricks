@@ -1,7 +1,1 @@
-{{ if .asset_url }}
-<video controls{{ if .height }} height="{{ .height }}"{{ end }} style="max-width:100%">
-  <source src="{{ .asset_url }}">
-</video>
-{{ else }}
-<p class="tonkago-empty">Kein Video gewählt.</p>
-{{ end }}
+{{ .Doc.Editable.Video "asset_id" (dict "flat" true) }}
