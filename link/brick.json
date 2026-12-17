@@ -1,8 +1,36 @@
 {
   "key": "link",
   "label": "Link",
+  "icon": "link",
+  "category": "navigation",
+  "description": "Plain text link to a page, asset or URL.",
   "fields": [
-    { "name": "label", "type": "input", "label": "Beschriftung" },
-    { "name": "target", "type": "input", "label": "Ziel-URL" }
-  ]
+    {
+      "name": "label",
+      "type": "input",
+      "label": "Link"
+    }
+  ],
+  "translations": {
+    "de": {
+      "label": "Link",
+      "description": "Einfacher Textlink auf Seite, Asset oder URL.",
+      "fields.label.label": "Link"
+    },
+    "fr": {
+      "label": "Lien",
+      "description": "Lien texte vers une page, un fichier ou une URL.",
+      "fields.label.label": "Lien"
+    },
+    "es": {
+      "label": "Enlace",
+      "description": "Enlace de texto a una página, archivo o URL.",
+      "fields.label.label": "Enlace"
+    },
+    "it": {
+      "label": "Link",
+      "description": "Link testuale a pagina, file o URL.",
+      "fields.label.label": "Link"
+    }
+  }
 }

@@ -1,9 +1,76 @@
 {
   "key": "button",
   "label": "Button",
-  "description": "Einzelner Schaltflächen-Link mit Beschriftung und Ziel.",
+  "icon": "smart_button",
+  "category": "navigation",
+  "description": "Call-to-action link styled as a button.",
   "fields": [
-    { "name": "label", "type": "input", "label": "Beschriftung" },
-    { "name": "target", "type": "input", "label": "Ziel-URL" }
-  ]
+    {
+      "name": "label",
+      "type": "input",
+      "label": "Link"
+    }
+  ],
+  "settings": [
+    {
+      "name": "style",
+      "type": "select",
+      "label": "Style",
+      "options": [
+        {
+          "value": "primary",
+          "label": "Primary"
+        },
+        {
+          "value": "secondary",
+          "label": "Secondary"
+        },
+        {
+          "value": "ghost",
+          "label": "Outline"
+        }
+      ]
+    }
+  ],
+  "css": [
+    "button.css"
+  ],
+  "translations": {
+    "de": {
+      "label": "Button",
+      "description": "Call-to-Action-Link im Button-Stil.",
+      "fields.label.label": "Link",
+      "settings.style.label": "Stil",
+      "settings.style.options.primary.label": "Primär",
+      "settings.style.options.secondary.label": "Sekundär",
+      "settings.style.options.ghost.label": "Kontur"
+    },
+    "fr": {
+      "label": "Bouton",
+      "description": "Lien d'appel à l'action en forme de bouton.",
+      "fields.label.label": "Lien",
+      "settings.style.label": "Style",
+      "settings.style.options.primary.label": "Principal",
+      "settings.style.options.secondary.label": "Secondaire",
+      "settings.style.options.ghost.label": "Contour"
+    },
+    "es": {
+      "label": "Botón",
+      "description": "Enlace de llamada a la acción con estilo de botón.",
+      "fields.label.label": "Enlace",
+      "settings.style.label": "Estilo",
+      "settings.style.options.primary.label": "Principal",
+      "settings.style.options.secondary.label": "Secundario",
+      "settings.style.options.ghost.label": "Contorno"
+    },
+    "it": {
+      "label": "Pulsante",
+      "description": "Link call-to-action in stile pulsante.",
+      "fields.label.label": "Link",
+      "settings.style.label": "Stile",
+      "settings.style.options.primary.label": "Primario",
+      "settings.style.options.secondary.label": "Secondario",
+      "settings.style.options.ghost.label": "Contorno"
+    }
+  }
 }

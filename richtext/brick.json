@@ -1,8 +1,16 @@
 {
   "key": "richtext",
-  "label": "Text (Rich)",
-  "description": "Absatz mit formatiertem Text.",
+  "label": "Rich text (deprecated)",
+  "icon": "format_align_left",
+  "category": "text",
+  "description": "Deprecated duplicate of the wysiwyg brick; kept so existing content still renders. Use \"wysiwyg\" for new content.",
   "fields": [
     { "name": "text", "type": "wysiwyg", "label": "Text" }
-  ]
+  ],
+  "translations": {
+    "de": { "label": "Text (formatiert, veraltet)", "description": "Veraltetes Duplikat des WYSIWYG-Bricks; bleibt für bestehende Inhalte. Für neue Inhalte \"wysiwyg\" verwenden.", "fields.text.label": "Text" },
+    "fr": { "label": "Texte enrichi (obsolète)", "description": "Doublon obsolète du bloc wysiwyg ; utilisez « wysiwyg ».", "fields.text.label": "Texte" },
+    "es": { "label": "Texto enriquecido (obsoleto)", "description": "Duplicado obsoleto del bloque wysiwyg; use «wysiwyg».", "fields.text.label": "Texto" },
+    "it": { "label": "Testo formattato (obsoleto)", "description": "Duplicato obsoleto del blocco wysiwyg; usare «wysiwyg».", "fields.text.label": "Testo" }
+  }
 }

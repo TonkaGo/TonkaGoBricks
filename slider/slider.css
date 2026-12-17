@@ -1,0 +1,3 @@
+.tonkago-slider { display: flex; gap: .5rem; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: .25rem; }
+.tonkago-slider-item { flex: 0 0 min(80%, 28rem); scroll-snap-align: start; }
+.tonkago-slider-item img { display: block; width: 100%; height: auto; border-radius: .25rem; }

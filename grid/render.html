@@ -1,11 +1,6 @@
-{{ if eq .layout "1-2" }}
-<div class="tonkago-grid tonkago-grid-2" style="display:grid;grid-template-columns:1fr 1fr;gap:16px">{{ .inner }}</div>
-{{ else if eq .layout "1-3" }}
-<div class="tonkago-grid tonkago-grid-3" style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px">{{ .inner }}</div>
-{{ else if eq .layout "1-3-left" }}
-<div class="tonkago-grid tonkago-grid-3-left" style="display:grid;grid-template-columns:2fr 1fr;gap:16px">{{ .inner }}</div>
-{{ else if eq .layout "1-3-right" }}
-<div class="tonkago-grid tonkago-grid-3-right" style="display:grid;grid-template-columns:1fr 2fr;gap:16px">{{ .inner }}</div>
-{{ else }}
-<div class="tonkago-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:16px">{{ .inner }}</div>
-{{ end }}
+{{ $layout := or .layout "1-2" }}
+<div class="tonkago-grid tonkago-grid--{{ $layout }}{{ if .change_order_mobile }} tonkago-grid--reverse-mobile{{ end }}">
+  <div class="tonkago-grid-col">{{ .Doc.Editable.Wysiwyg "col_1" }}</div>
+  <div class="tonkago-grid-col">{{ .Doc.Editable.Wysiwyg "col_2" }}</div>
+  {{ if eq $layout "1-3" }}<div class="tonkago-grid-col">{{ .Doc.Editable.Wysiwyg "col_3" }}</div>{{ end }}
+</div>

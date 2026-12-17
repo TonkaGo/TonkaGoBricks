@@ -1,1 +1,3 @@
-<h2>{{ .Doc.Editable.Input "text" }}</h2>
+{{ $level := or .level "h2" }}{{ if eq $level "h3" }}<h3 class="tonkago-headline">{{ .Doc.Editable.Input "text" }}</h3>
+{{ else if eq $level "h4" }}<h4 class="tonkago-headline">{{ .Doc.Editable.Input "text" }}</h4>
+{{ else }}<h2 class="tonkago-headline">{{ .Doc.Editable.Input "text" }}</h2>{{ end }}

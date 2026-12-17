@@ -1,13 +1,65 @@
 {
   "key": "image",
-  "label": "Bild",
-  "description": "Asset-Bild mit optionaler Bildunterschrift.",
+  "label": "Image",
+  "icon": "image",
+  "category": "media",
+  "description": "Image asset with optional caption.",
   "fields": [
-    { "name": "asset_id", "type": "asset", "label": "Bild" },
-    { "name": "caption", "type": "input", "label": "Bildunterschrift" }
+    {
+      "name": "asset_id",
+      "type": "asset",
+      "label": "Image"
+    },
+    {
+      "name": "caption",
+      "type": "input",
+      "label": "Caption"
+    }
   ],
   "settings": [
-    { "name": "thumbnail", "type": "thumbnail", "label": "Vorschaubild" },
-    { "name": "upload_folder_id", "type": "asset_folder", "label": "Upload-Ordner" }
-  ]
+    {
+      "name": "thumbnail",
+      "type": "thumbnail",
+      "label": "Thumbnail"
+    },
+    {
+      "name": "upload_folder_id",
+      "type": "asset_folder",
+      "label": "Upload folder"
+    }
+  ],
+  "translations": {
+    "de": {
+      "label": "Bild",
+      "description": "Bild-Asset mit optionaler Bildunterschrift.",
+      "fields.asset_id.label": "Bild",
+      "fields.caption.label": "Bildunterschrift",
+      "settings.thumbnail.label": "Vorschaubild",
+      "settings.upload_folder_id.label": "Upload-Ordner"
+    },
+    "fr": {
+      "label": "Image",
+      "description": "Image avec légende facultative.",
+      "fields.asset_id.label": "Image",
+      "fields.caption.label": "Légende",
+      "settings.thumbnail.label": "Miniature",
+      "settings.upload_folder_id.label": "Dossier d'envoi"
+    },
+    "es": {
+      "label": "Imagen",
+      "description": "Imagen con pie de foto opcional.",
+      "fields.asset_id.label": "Imagen",
+      "fields.caption.label": "Pie de foto",
+      "settings.thumbnail.label": "Miniatura",
+      "settings.upload_folder_id.label": "Carpeta de subida"
+    },
+    "it": {
+      "label": "Immagine",
+      "description": "Immagine con didascalia facoltativa.",
+      "fields.asset_id.label": "Immagine",
+      "fields.caption.label": "Didascalia",
+      "settings.thumbnail.label": "Miniatura",
+      "settings.upload_folder_id.label": "Cartella di caricamento"
+    }
+  }
 }
