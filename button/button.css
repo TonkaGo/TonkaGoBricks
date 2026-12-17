@@ -1,13 +1,24 @@
-.tonkago-button { margin: 0 0 1rem; }
+/* Served in the cascade layer "tonkago-bricks": site rules always win.
+   The look comes from custom properties a theme sets per site, e.g.
+   :root { --tonkago-button-primary-bg: #0a5; --tonkago-button-radius: 0; } */
+.tonkago-button { margin: var(--tonkago-button-margin, 0 0 1rem); }
 .tonkago-button-link {
   display: inline-block;
-  padding: .65rem 1.2rem;
-  border: 2px solid currentColor;
-  border-radius: .5rem;
-  font-weight: 600;
+  padding: var(--tonkago-button-padding, .65rem 1.2rem);
+  border: var(--tonkago-button-border-width, 2px) solid currentColor;
+  border-radius: var(--tonkago-button-radius, .5rem);
+  font-weight: var(--tonkago-button-weight, 600);
   text-decoration: none;
 }
-.tonkago-button--primary .tonkago-button-link { background: #222; border-color: #222; color: #fff; }
-.tonkago-button--secondary .tonkago-button-link { background: #e9e6e1; border-color: #e9e6e1; color: #222; }
-.tonkago-button--ghost .tonkago-button-link { background: transparent; color: inherit; }
+.tonkago-button--primary .tonkago-button-link {
+  background: var(--tonkago-button-primary-bg, #222);
+  border-color: var(--tonkago-button-primary-bg, #222);
+  color: var(--tonkago-button-primary-color, #fff);
+}
+.tonkago-button--secondary .tonkago-button-link {
+  background: var(--tonkago-button-secondary-bg, #e9e6e1);
+  border-color: var(--tonkago-button-secondary-bg, #e9e6e1);
+  color: var(--tonkago-button-secondary-color, #222);
+}
+.tonkago-button--ghost .tonkago-button-link { background: transparent; color: var(--tonkago-button-ghost-color, inherit); }
 .tonkago-button-link:hover { filter: brightness(1.1); }
