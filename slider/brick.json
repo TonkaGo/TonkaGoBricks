@@ -1,10 +1,60 @@
 {
   "key": "slider",
-  "label": "Bild-Slider",
- "description": "Bilderserie aus den Brick-Einstellungen: Bild-Ordner (asset_folder) oder explizite Bildauswahl (assetlist), nach Vorbild des Editor-ImageSlider-Areabricks; ohne Auswahl leer.",
+  "label": "Image slider",
+  "icon": "view_carousel",
+  "category": "media",
+  "description": "Horizontally scrolling image series from a selection or an asset folder.",
   "settings": [
-    { "name": "folder_id", "type": "asset_folder", "label": "Bild-Ordner" },
-    { "name": "asset_ids", "type": "assetlist", "label": "Bilder (Alternative zum Ordner)", "allowed_asset_types": ["image"] },
-    { "name": "thumbnail", "type": "thumbnail", "label": "Vorschaubild" }
-  ]
+    {
+      "name": "asset_ids",
+      "type": "assetlist",
+      "label": "Images",
+      "allowed_asset_types": [
+        "image"
+      ]
+    },
+    {
+      "name": "folder_id",
+      "type": "asset_folder",
+      "label": "Image folder (alternative)"
+    },
+    {
+      "name": "thumbnail",
+      "type": "thumbnail",
+      "label": "Thumbnail"
+    }
+  ],
+  "css": [
+    "slider.css"
+  ],
+  "translations": {
+    "de": {
+      "label": "Bild-Slider",
+      "description": "Horizontal scrollende Bilderserie aus Auswahl oder Asset-Ordner.",
+      "settings.asset_ids.label": "Bilder",
+      "settings.folder_id.label": "Bilder-Ordner (Alternative)",
+      "settings.thumbnail.label": "Vorschaubild"
+    },
+    "fr": {
+      "label": "Carrousel d'images",
+      "description": "Série d'images défilant horizontalement.",
+      "settings.asset_ids.label": "Images",
+      "settings.folder_id.label": "Dossier d'images (alternative)",
+      "settings.thumbnail.label": "Miniature"
+    },
+    "es": {
+      "label": "Carrusel de imágenes",
+      "description": "Serie de imágenes con desplazamiento horizontal.",
+      "settings.asset_ids.label": "Imágenes",
+      "settings.folder_id.label": "Carpeta de imágenes (alternativa)",
+      "settings.thumbnail.label": "Miniatura"
+    },
+    "it": {
+      "label": "Slider immagini",
+      "description": "Serie di immagini a scorrimento orizzontale.",
+      "settings.asset_ids.label": "Immagini",
+      "settings.folder_id.label": "Cartella immagini (alternativa)",
+      "settings.thumbnail.label": "Miniatura"
+    }
+  }
 }

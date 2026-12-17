@@ -1,1 +1,1 @@
-{{ .Doc.Editable.Link "label" (dict "class" "tonkago-button-link") }}
+{{ $style := or .style "primary" }}<div class="tonkago-button tonkago-button--{{ $style }}">{{ .Doc.Editable.Link "label" (dict "class" "tonkago-button-link") }}</div>

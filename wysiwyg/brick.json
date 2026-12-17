@@ -1,8 +1,36 @@
 {
   "key": "wysiwyg",
-  "label": "Text (WYSIWYG)",
-  "description": "Formatierter Text mit Inline-Editor.",
+  "label": "Rich text",
+  "icon": "format_align_left",
+  "category": "text",
+  "description": "Formatted text with the inline editor.",
   "fields": [
-    { "name": "text", "type": "wysiwyg", "label": "Text" }
-  ]
+    {
+      "name": "text",
+      "type": "wysiwyg",
+      "label": "Text"
+    }
+  ],
+  "translations": {
+    "de": {
+      "label": "Text (formatiert)",
+      "description": "Formatierter Text mit Inline-Editor.",
+      "fields.text.label": "Text"
+    },
+    "fr": {
+      "label": "Texte enrichi",
+      "description": "Texte mis en forme avec l'éditeur intégré.",
+      "fields.text.label": "Texte"
+    },
+    "es": {
+      "label": "Texto enriquecido",
+      "description": "Texto con formato y editor integrado.",
+      "fields.text.label": "Texto"
+    },
+    "it": {
+      "label": "Testo formattato",
+      "description": "Testo formattato con editor integrato.",
+      "fields.text.label": "Testo"
+    }
+  }
 }

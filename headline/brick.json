@@ -1,8 +1,73 @@
 {
   "key": "headline",
-  "label": "Überschrift",
-  "description": "Einfache Überschrift als h2.",
+  "label": "Headline",
+  "icon": "title",
+  "category": "text",
+  "description": "Section heading (h2, h3 or h4).",
   "fields": [
-    { "name": "text", "type": "input", "label": "Text" }
-  ]
+    {
+      "name": "text",
+      "type": "input",
+      "label": "Text"
+    }
+  ],
+  "settings": [
+    {
+      "name": "level",
+      "type": "select",
+      "label": "Level",
+      "options": [
+        {
+          "value": "h2",
+          "label": "Heading 2"
+        },
+        {
+          "value": "h3",
+          "label": "Heading 3"
+        },
+        {
+          "value": "h4",
+          "label": "Heading 4"
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "de": {
+      "label": "Überschrift",
+      "description": "Abschnittsüberschrift (h2, h3 oder h4).",
+      "fields.text.label": "Text",
+      "settings.level.label": "Ebene",
+      "settings.level.options.h2.label": "Überschrift 2",
+      "settings.level.options.h3.label": "Überschrift 3",
+      "settings.level.options.h4.label": "Überschrift 4"
+    },
+    "fr": {
+      "label": "Titre",
+      "description": "Titre de section (h2, h3 ou h4).",
+      "fields.text.label": "Texte",
+      "settings.level.label": "Niveau",
+      "settings.level.options.h2.label": "Titre 2",
+      "settings.level.options.h3.label": "Titre 3",
+      "settings.level.options.h4.label": "Titre 4"
+    },
+    "es": {
+      "label": "Título",
+      "description": "Título de sección (h2, h3 o h4).",
+      "fields.text.label": "Texto",
+      "settings.level.label": "Nivel",
+      "settings.level.options.h2.label": "Título 2",
+      "settings.level.options.h3.label": "Título 3",
+      "settings.level.options.h4.label": "Título 4"
+    },
+    "it": {
+      "label": "Titolo",
+      "description": "Titolo di sezione (h2, h3 o h4).",
+      "fields.text.label": "Testo",
+      "settings.level.label": "Livello",
+      "settings.level.options.h2.label": "Titolo 2",
+      "settings.level.options.h3.label": "Titolo 3",
+      "settings.level.options.h4.label": "Titolo 4"
+    }
+  }
 }

@@ -1,35 +1,111 @@
 {
   "key": "grid",
-  "label": "Raster (Grid)",
- "description": "Zweispaltiges oder Dreispaltiges Raster mit optionaler Reihenfolge-Änderung auf Mobilgeräten.",
+  "label": "Columns",
+  "icon": "view_column",
+  "category": "layout",
+  "description": "Two or three text columns; optionally reversed on mobile.",
   "fields": [
     {
-      "name": "layout",
-      "type": "select",
-      "label": "Aufteilung",
-      "options": [
-        {
-          "value": "1-2",
-          "label": "1 / 2 Spalten"
-        },
-        {
-          "value": "1-3",
-          "label": "1 / 3 Spalten"
-        },
-        {
-          "value": "1-3-left",
-          "label": "1 / 3 links gross"
-        },
-        {
-          "value": "1-3-right",
-          "label": "1 / 3 rechts gross"
-        }
-      ]
+      "name": "col_1",
+      "type": "wysiwyg",
+      "label": "Column 1"
+    },
+    {
+      "name": "col_2",
+      "type": "wysiwyg",
+      "label": "Column 2"
+    },
+    {
+      "name": "col_3",
+      "type": "wysiwyg",
+      "label": "Column 3"
     },
     {
       "name": "change_order_mobile",
       "type": "checkbox",
-      "label": "Reihenfolge mobil ändern"
+      "label": "Reverse order on mobile"
     }
-  ]
+  ],
+  "settings": [
+    {
+      "name": "layout",
+      "type": "select",
+      "label": "Layout",
+      "options": [
+        {
+          "value": "1-2",
+          "label": "Two columns"
+        },
+        {
+          "value": "1-3",
+          "label": "Three columns"
+        },
+        {
+          "value": "1-3-left",
+          "label": "Two columns, wide left"
+        },
+        {
+          "value": "1-3-right",
+          "label": "Two columns, wide right"
+        }
+      ]
+    }
+  ],
+  "css": [
+    "grid.css"
+  ],
+  "translations": {
+    "de": {
+      "label": "Spalten",
+      "description": "Zwei oder drei Textspalten, mobil optional umgekehrt.",
+      "fields.col_1.label": "Spalte 1",
+      "fields.col_2.label": "Spalte 2",
+      "fields.col_3.label": "Spalte 3",
+      "fields.change_order_mobile.label": "Reihenfolge mobil umkehren",
+      "settings.layout.label": "Aufteilung",
+      "settings.layout.options.1-2.label": "Zwei Spalten",
+      "settings.layout.options.1-3.label": "Drei Spalten",
+      "settings.layout.options.1-3-left.label": "Zwei Spalten, links breit",
+      "settings.layout.options.1-3-right.label": "Zwei Spalten, rechts breit"
+    },
+    "fr": {
+      "label": "Colonnes",
+      "description": "Deux ou trois colonnes de texte.",
+      "fields.col_1.label": "Colonne 1",
+      "fields.col_2.label": "Colonne 2",
+      "fields.col_3.label": "Colonne 3",
+      "fields.change_order_mobile.label": "Inverser l'ordre sur mobile",
+      "settings.layout.label": "Disposition",
+      "settings.layout.options.1-2.label": "Deux colonnes",
+      "settings.layout.options.1-3.label": "Trois colonnes",
+      "settings.layout.options.1-3-left.label": "Deux colonnes, gauche large",
+      "settings.layout.options.1-3-right.label": "Deux colonnes, droite large"
+    },
+    "es": {
+      "label": "Columnas",
+      "description": "Dos o tres columnas de texto.",
+      "fields.col_1.label": "Columna 1",
+      "fields.col_2.label": "Columna 2",
+      "fields.col_3.label": "Columna 3",
+      "fields.change_order_mobile.label": "Invertir orden en móvil",
+      "settings.layout.label": "Distribución",
+      "settings.layout.options.1-2.label": "Dos columnas",
+      "settings.layout.options.1-3.label": "Tres columnas",
+      "settings.layout.options.1-3-left.label": "Dos columnas, izquierda ancha",
+      "settings.layout.options.1-3-right.label": "Dos columnas, derecha ancha"
+    },
+    "it": {
+      "label": "Colonne",
+      "description": "Due o tre colonne di testo.",
+      "fields.col_1.label": "Colonna 1",
+      "fields.col_2.label": "Colonna 2",
+      "fields.col_3.label": "Colonna 3",
+      "fields.change_order_mobile.label": "Inverti ordine su mobile",
+      "settings.layout.label": "Disposizione",
+      "settings.layout.options.1-2.label": "Due colonne",
+      "settings.layout.options.1-3.label": "Tre colonne",
+      "settings.layout.options.1-3-left.label": "Due colonne, sinistra larga",
+      "settings.layout.options.1-3-right.label": "Due colonne, destra larga"
+    }
+  }
 }

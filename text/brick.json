@@ -1,8 +1,36 @@
 {
   "key": "text",
-  "label": "Text",
-  "description": "Absatz mit einfachem Text.",
+  "label": "Plain text",
+  "icon": "notes",
+  "category": "text",
+  "description": "Paragraph of unformatted text.",
   "fields": [
-    { "name": "text", "type": "textarea", "label": "Text" }
-  ]
+    {
+      "name": "text",
+      "type": "textarea",
+      "label": "Text"
+    }
+  ],
+  "translations": {
+    "de": {
+      "label": "Text (einfach)",
+      "description": "Absatz ohne Formatierung.",
+      "fields.text.label": "Text"
+    },
+    "fr": {
+      "label": "Texte simple",
+      "description": "Paragraphe sans mise en forme.",
+      "fields.text.label": "Texte"
+    },
+    "es": {
+      "label": "Texto simple",
+      "description": "Párrafo sin formato.",
+      "fields.text.label": "Texto"
+    },
+    "it": {
+      "label": "Testo semplice",
+      "description": "Paragrafo senza formattazione.",
+      "fields.text.label": "Testo"
+    }
+  }
 }
