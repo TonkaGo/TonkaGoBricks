@@ -1,11 +1,83 @@
 {
   "key": "gallery",
-  "label": "Bildergalerie",
-  "fields": [
-    { "name": "asset_ids", "type": "assetlist", "label": "Bilder" }
-  ],
+  "label": "Gallery",
+  "icon": "photo_library",
+  "category": "media",
+  "description": "Image grid from a selection or an asset folder.",
   "settings": [
-    { "name": "folder_id", "type": "asset_folder", "label": "Bilderordner" },
-    { "name": "thumbnail", "type": "thumbnail", "label": "Vorschaubild" }
-  ]
+    {
+      "name": "asset_ids",
+      "type": "assetlist",
+      "label": "Images",
+      "allowed_asset_types": [
+        "image"
+      ]
+    },
+    {
+      "name": "folder_id",
+      "type": "asset_folder",
+      "label": "Image folder (alternative)"
+    },
+    {
+      "name": "thumbnail",
+      "type": "thumbnail",
+      "label": "Thumbnail"
+    },
+    {
+      "name": "columns",
+      "type": "select",
+      "label": "Columns",
+      "options": [
+        {
+          "value": "2",
+          "label": "2"
+        },
+        {
+          "value": "3",
+          "label": "3"
+        },
+        {
+          "value": "4",
+          "label": "4"
+        }
+      ]
+    }
+  ],
+  "css": [
+    "gallery.css"
+  ],
+  "translations": {
+    "de": {
+      "label": "Bildergalerie",
+      "description": "Bildraster aus Auswahl oder Asset-Ordner.",
+      "settings.asset_ids.label": "Bilder",
+      "settings.folder_id.label": "Bilder-Ordner (Alternative)",
+      "settings.thumbnail.label": "Vorschaubild",
+      "settings.columns.label": "Spalten"
+    },
+    "fr": {
+      "label": "Galerie",
+      "description": "Grille d'images depuis une sélection ou un dossier.",
+      "settings.asset_ids.label": "Images",
+      "settings.folder_id.label": "Dossier d'images (alternative)",
+      "settings.thumbnail.label": "Miniature",
+      "settings.columns.label": "Colonnes"
+    },
+    "es": {
+      "label": "Galería",
+      "description": "Cuadrícula de imágenes de una selección o carpeta.",
+      "settings.asset_ids.label": "Imágenes",
+      "settings.folder_id.label": "Carpeta de imágenes (alternativa)",
+      "settings.thumbnail.label": "Miniatura",
+      "settings.columns.label": "Columnas"
+    },
+    "it": {
+      "label": "Galleria",
+      "description": "Griglia di immagini da selezione o cartella.",
+      "settings.asset_ids.label": "Immagini",
+      "settings.folder_id.label": "Cartella immagini (alternativa)",
+      "settings.thumbnail.label": "Miniatura",
+      "settings.columns.label": "Colonne"
+    }
+  }
 }

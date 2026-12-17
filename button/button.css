@@ -1,0 +1,13 @@
+.tonkago-button { margin: 0 0 1rem; }
+.tonkago-button-link {
+  display: inline-block;
+  padding: .65rem 1.2rem;
+  border: 2px solid currentColor;
+  border-radius: .5rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.tonkago-button--primary .tonkago-button-link { background: #222; border-color: #222; color: #fff; }
+.tonkago-button--secondary .tonkago-button-link { background: #e9e6e1; border-color: #e9e6e1; color: #222; }
+.tonkago-button--ghost .tonkago-button-link { background: transparent; color: inherit; }
+.tonkago-button-link:hover { filter: brightness(1.1); }

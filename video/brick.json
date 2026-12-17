@@ -1,8 +1,36 @@
 {
   "key": "video",
   "label": "Video",
-  "description": "Video-Asset mit Vorschaubild aus den Video-Thumbnails.",
+  "icon": "movie",
+  "category": "media",
+  "description": "Video asset with poster from the video thumbnails.",
   "fields": [
-    { "name": "asset_id", "type": "asset", "label": "Video" }
-  ]
+    {
+      "name": "asset_id",
+      "type": "asset",
+      "label": "Video"
+    }
+  ],
+  "translations": {
+    "de": {
+      "label": "Video",
+      "description": "Video-Asset mit Vorschaubild aus den Video-Thumbnails.",
+      "fields.asset_id.label": "Video"
+    },
+    "fr": {
+      "label": "Vidéo",
+      "description": "Vidéo avec image d'aperçu.",
+      "fields.asset_id.label": "Vidéo"
+    },
+    "es": {
+      "label": "Vídeo",
+      "description": "Vídeo con imagen de portada.",
+      "fields.asset_id.label": "Vídeo"
+    },
+    "it": {
+      "label": "Video",
+      "description": "Video con immagine di anteprima.",
+      "fields.asset_id.label": "Video"
+    }
+  }
 }
