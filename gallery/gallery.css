@@ -1,7 +1,8 @@
-.tonkago-gallery { display: grid; gap: .5rem; grid-template-columns: repeat(var(--tonkago-gallery-cols, 3), minmax(0, 1fr)); }
+/* Layout only (cascade layer "tonkago-bricks"); look via custom properties. */
+.tonkago-gallery { display: grid; gap: var(--tonkago-gallery-gap, .5rem); grid-template-columns: repeat(var(--tonkago-gallery-cols, 3), minmax(0, 1fr)); }
 .tonkago-gallery--cols-2 { --tonkago-gallery-cols: 2; }
 .tonkago-gallery--cols-3 { --tonkago-gallery-cols: 3; }
 .tonkago-gallery--cols-4 { --tonkago-gallery-cols: 4; }
 .tonkago-gallery-item { margin: 0; }
-.tonkago-gallery-item img { display: block; width: 100%; height: auto; border-radius: .25rem; }
+.tonkago-gallery-item img { display: block; width: 100%; height: auto; border-radius: var(--tonkago-gallery-radius, .25rem); }
 @media (max-width: 640px) { .tonkago-gallery { --tonkago-gallery-cols: 2; } }
