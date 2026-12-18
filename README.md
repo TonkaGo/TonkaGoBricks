@@ -47,3 +47,7 @@ needed. The core never overwrites existing brick folders.
 | gallery | media | images or folder (settings), 2–4 columns |
 | slider | media | images or folder (settings), scroll-snap |
 | grid | layout | 2 or 3 rich-text columns, optional mobile reverse |
+
+## Lizenz
+
+**Apache License 2.0** – siehe [LICENSE](LICENSE). Der Name "TonkaGo" und die Logos sind Marken, siehe [TRADEMARK.md](TRADEMARK.md).
