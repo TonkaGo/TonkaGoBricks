@@ -22,3 +22,7 @@ Point `TONKAGO_BRICKS_DIR` at the folder (default in the skeleton:
 `./templates/areas`) and reload extensions in the studio
 (Verwaltung → Erweiterungen neu laden) after changes — no restart
 needed. The core never overwrites existing brick folders.
+
+## Lizenz
+
+**Apache License 2.0** – siehe [LICENSE](LICENSE). Der Name "TonkaGo" und die Logos sind Marken, siehe [TRADEMARK.md](TRADEMARK.md).
