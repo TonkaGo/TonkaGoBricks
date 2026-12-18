@@ -1,52 +1,87 @@
 # TonkaGoBricks
 
-Starter set of TonkaGo bricks (area extensions). A brick is a folder with
-a `brick.json` manifest and a `render.html` view template — no code
-needed. See `docs/bricks.md` in the core repository for the manifest
-contract and template functions.
+Elf fertige Inhaltsblöcke für [TonkaGo](https://github.com/TonkaGo/TonkaGoCore).
+Jeder Brick ist ein Ordner mit Beschreibung und Template, ganz ohne Go-Code.
 
-## Usage in a client project
+| Brick | Kategorie | Inhalt | Einstellungen |
+|---|---|---|---|
+| `headline` | Text | Überschrift | Ebene h2, h3, h4 |
+| `text` | Text | unformatierter Absatz | – |
+| `wysiwyg` | Text | formatierter Text | – |
+| `button` | Navigation | Link als Schaltfläche | Stil: primary, secondary, ghost |
+| `link` | Navigation | einfacher Textlink | – |
+| `image` | Medien | Bild mit Unterschrift | Vorschaubild, Upload-Ordner |
+| `video` | Medien | Video mit Standbild | – |
+| `gallery` | Medien | Bilder nebeneinander | Auswahl oder Ordner, Vorschaubild, 2 bis 4 Spalten |
+| `slider` | Medien | Bilder zum Durchblättern | Auswahl oder Ordner, Vorschaubild |
+| `grid` | Layout | zwei oder drei Textspalten, auf dem Handy umkehrbar | Aufteilung |
+| `richtext` | Text | veraltet, für bestehende Inhalte; neu `wysiwyg` verwenden | – |
 
-Reference this repository from your project, either as a git submodule
-under `templates/areas/` (shared updates) or as a plain copy
-(customer-owned, free to change):
+## Einbauen
+
+Als Kopie, wenn du die Bricks anpassen willst:
 
 ```bash
-# as submodule
-git submodule add https://github.com/TonkaGo/TonkaGoBricks.git templates/areas
-# or as copy
-cp -r TonkaGoBricks/* templates/areas/
+git clone https://github.com/TonkaGo/TonkaGoBricks.git /tmp/bricks
+cp -r /tmp/bricks/{headline,text,wysiwyg,button,image,gallery} bricks/
 ```
 
-Point `TONKAGO_BRICKS_DIR` at the folder (default in the skeleton:
-`./templates/areas`) and reload extensions in the studio
-(Verwaltung → Erweiterungen neu laden) after changes — no restart
-needed. The core never overwrites existing brick folders.
+Als Submodul, wenn du Aktualisierungen übernehmen willst:
 
-## Manifest conventions
+```bash
+git submodule add https://github.com/TonkaGo/TonkaGoBricks.git bricks
+```
 
-- English base texts in `brick.json`; other languages under
-  `translations` (`label`, `description`, `fields.<name>.label`,
-  `settings.<name>.label`, `…options.<value>.label`).
-- `icon` (Material Symbols name) and `category` (`text`, `media`,
-  `layout`, `navigation`, …) for the studio palette.
-- Styles go into a CSS file declared in `css` (no inline styles); the
-  core includes it on every page that uses the brick.
-- `richtext` is deprecated (duplicate of `wysiwyg`) and only kept so
-  existing content still renders.
+`TONKAGO_BRICKS_DIR` muss auf den Ordner zeigen. Danach im Studio den **Cache
+leeren** oder `tonkago extensions reload` ausführen. Der Core überschreibt
+vorhandene Brick-Ordner nie.
 
-| Brick | Category | Notes |
-|---|---|---|
-| headline | text | `level` setting h2/h3/h4 |
-| text | text | plain textarea |
-| wysiwyg | text | rich text |
-| button | navigation | link editable, `style` setting (primary/secondary/ghost) |
-| link | navigation | plain text link |
-| image | media | asset + caption, thumbnail setting |
-| video | media | video asset with poster |
-| gallery | media | images or folder (settings), 2–4 columns |
-| slider | media | images or folder (settings), scroll-snap |
-| grid | layout | 2 or 3 rich-text columns, optional mobile reverse |
+Im Template braucht es einen Bereich, in den Redakteure die Bricks einfügen:
+
+```html
+{{ .Doc.Editable.Area "content" }}
+```
+
+## Gestalten
+
+Das mitgelieferte CSS liegt in der Kaskadenebene `tonkago-bricks`. Regeln deines
+Themes gewinnen darum immer, ohne `!important`:
+
+```css
+.tonkago-button-link { border-radius: 999px; }
+```
+
+Für Farben und Abstände reichen oft die CSS-Variablen der Bricks. Welche es gibt,
+steht in der CSS-Datei des jeweiligen Bricks:
+
+```css
+:root {
+  --tonkago-button-primary-bg: #0a5;
+  --tonkago-button-radius: 0;
+}
+```
+
+Wer alles selbst gestaltet, lässt die Styles im Layout weg:
+
+```html
+{{ .Doc.LayoutStyles "main" "no-brick-css" }}
+{{ .Doc.LayoutStyles "main" "no-brick-css:slider,grid" }}
+```
+
+Für andere Markup-Strukturen die `render.html` in deiner Kopie ändern.
+
+## Eigene Bricks
+
+Eine Anleitung mit vollständigem Beispiel steht in der
+[Brick-Dokumentation](https://github.com/TonkaGo/TonkaGoCore/blob/main/docs/bricks.md).
+
+Regeln für Beiträge in diesem Repo:
+
+- Texte in `brick.json` auf Englisch, andere Sprachen unter `translations`.
+- `icon` und `category` angeben.
+- Styles in eine CSS-Datei, keine Inline-Styles.
+- Felder über `.Doc.Editable.…` ausgeben, damit sie in der Vorschau bearbeitbar
+  sind.
 
 ## Lizenz
 
