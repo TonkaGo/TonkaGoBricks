@@ -92,3 +92,13 @@ Rules for contributions to this repository:
 ## License
 
 **Apache License 2.0**, see [LICENSE](LICENSE). The name "TonkaGo" and the logos are trademarks, see [TRADEMARK.md](TRADEMARK.md).
+
+## Browser checks
+
+Run `python3 -m http.server 8099 --bind 127.0.0.1` in this checkout and
+open `http://127.0.0.1:8099/tests/slider.html`. Expect PASS for focus,
+list semantics, scroll snapping and horizontal movement at 320 and 960 pixels.
+The fixture reads the shipped tags and stylesheet. Test actual image data
+and edit mode with `TONKAGO_TEST_BRICKS=/path/to/TonkaGoBricks go test ./internal/render -run StarterBrickCompatibility -count=1` in Core.
+The link brick stores a flat target and label. The button keeps a nested
+link so existing documents retain their fields. Both use the same Link editable.

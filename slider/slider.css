@@ -2,3 +2,5 @@
 .tonkago-slider { display: flex; gap: var(--tonkago-slider-gap, .5rem); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: .25rem; }
 .tonkago-slider-item { flex: 0 0 var(--tonkago-slider-item-width, min(80%, 28rem)); scroll-snap-align: start; }
 .tonkago-slider-item img { display: block; width: 100%; height: auto; border-radius: var(--tonkago-slider-radius, .25rem); }
+.tonkago-slider:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.tonkago-slider-item { min-width: 0; }

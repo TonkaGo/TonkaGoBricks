@@ -1,0 +1,29 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Slider browser check</title>
+<link rel="stylesheet" href="../slider/slider.css">
+<main></main>
+<output>WAIT</output>
+<script>
+async function test() {
+  const response = await fetch("../slider/render.html")
+  const source = await response.text()
+  const list = source.match(/<div class="tonkago-slider"[^>]*>/)[0]
+  const item = source.match(/<div class="tonkago-slider-item"[^>]*>/)[0]
+  const main = document.querySelector("main")
+  main.innerHTML = list + (item + "Slide</div>").repeat(4) + "</div>"
+  const slider = main.firstElementChild
+  slider.focus()
+  if (document.activeElement !== slider || slider.getAttribute("role") !== "list" ||
+      slider.querySelectorAll('[role="listitem"]').length !== 4) throw Error("semantics")
+  for (const width of [320, 960]) {
+    main.style.width = width + "px"
+    if (slider.clientWidth !== width || slider.scrollWidth <= width ||
+        getComputedStyle(slider).scrollSnapType !== "x mandatory") throw Error("layout")
+    slider.scrollLeft = width
+    if (slider.scrollLeft <= 0) throw Error("scroll")
+  }
+  document.querySelector("output").textContent = "PASS"
+}
+window.onload = () => test().catch(error => document.querySelector("output").textContent = error.message)
+</script>
