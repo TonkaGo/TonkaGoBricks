@@ -1,6 +1,6 @@
 {{ $images := .Doc.Asset.Images .asset_ids (dict "folderID" .folder_id "thumbnail" .thumbnail) }}
 {{ if $images }}
-<div class="tonkago-slider">
-  {{ range $images }}<div class="tonkago-slider-item">{{ . }}</div>{{ end }}
+<div class="tonkago-slider" role="list" tabindex="0">
+  {{ range $images }}<div class="tonkago-slider-item" role="listitem">{{ . }}</div>{{ end }}
 </div>
 {{ end }}
