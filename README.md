@@ -96,7 +96,7 @@ Rules for contributions to this repository:
 ## Browser checks
 
 Run `python3 -m http.server 8099 --bind 127.0.0.1` in this checkout and
-open `http://127.0.0.1:8099/tests/slider.html`. Expect PASS for focus,
+open `http://127.0.0.1:8099/slider-test.html`. Expect PASS for focus,
 list semantics, scroll snapping and horizontal movement at 320 and 960 pixels.
 The fixture reads the shipped tags and stylesheet. Test actual image data
 and edit mode with `TONKAGO_TEST_BRICKS=/path/to/TonkaGoBricks go test ./internal/render -run StarterBrickCompatibility -count=1` in Core.

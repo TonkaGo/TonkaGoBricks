@@ -1,12 +1,12 @@
 <!doctype html>
 <meta charset="utf-8">
 <title>Slider browser check</title>
-<link rel="stylesheet" href="../slider/slider.css">
+<link rel="stylesheet" href="slider/slider.css">
 <main></main>
 <output>WAIT</output>
 <script>
 async function test() {
-  const response = await fetch("../slider/render.html")
+  const response = await fetch("slider/render.html")
   const source = await response.text()
   const list = source.match(/<div class="tonkago-slider"[^>]*>/)[0]
   const item = source.match(/<div class="tonkago-slider-item"[^>]*>/)[0]
