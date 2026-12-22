@@ -1,0 +1,43 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  bricks:
+    name: manifests and Core rendering
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Manifests are valid JSON and declared files exist
+        run: |
+          for manifest in */brick.json; do
+            jq empty "$manifest"
+            test -f "$(dirname "$manifest")/render.html"
+            jq -r '((.css // []) + (.scripts // [])) | if type == "array" then .[] else . end' "$manifest" |
+              while read -r file; do test -f "$(dirname "$manifest")/$file"; done
+          done
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          repository: TonkaGo/TonkaGoCore
+          path: .core
+          persist-credentials: false
+      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5
+        with:
+          go-version-file: .core/go.mod
+          cache-dependency-path: .core/go.sum
+      - name: Rendering tests of the Core with these bricks
+        working-directory: .core
+        env:
+          TONKAGO_TEST_BRICKS: ${{ github.workspace }}
+        run: go test ./internal/render ./internal/editables
