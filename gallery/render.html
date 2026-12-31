@@ -3,4 +3,6 @@
 <div class="tonkago-gallery tonkago-gallery--cols-{{ or .columns "3" }}">
   {{ range $images }}<figure class="tonkago-gallery-item">{{ . }}</figure>{{ end }}
 </div>
+{{ else if .Doc.Editmode }}
+<p class="tonkago-brick-hint">Choose images or a folder in the settings of this brick.</p>
 {{ end }}

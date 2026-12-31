@@ -3,4 +3,6 @@
 <div class="tonkago-slider" role="list" tabindex="0">
   {{ range $images }}<div class="tonkago-slider-item" role="listitem">{{ . }}</div>{{ end }}
 </div>
+{{ else if .Doc.Editmode }}
+<p class="tonkago-brick-hint">Choose images or a folder in the settings of this brick.</p>
 {{ end }}
