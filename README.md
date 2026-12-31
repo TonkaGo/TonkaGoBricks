@@ -19,25 +19,16 @@ Each brick is a folder with a manifest and a template, without any Go code.
 
 ## Add them to a project
 
-As a copy, if you want to adapt the bricks:
+The [project tool](https://github.com/TonkaGo/TonkaGoCore/blob/main/docs/project-tool.md#bricks) copies bricks into the `bricks/` folder of your project:
 
 ```bash
-git clone https://github.com/TonkaGo/TonkaGoBricks.git /tmp/bricks
-cp -r /tmp/bricks/{headline,text,wysiwyg,button,image,gallery} bricks/
+tonkago bricks add                  # all
+tonkago bricks add image gallery    # only these
+bash scripts/update.sh
 ```
 
-As a submodule, if you want to take over updates:
-
-```bash
-git submodule add https://github.com/TonkaGo/TonkaGoBricks.git bricks
-```
-
-`TONKAGO_BRICKS_DIR` must point to the folder. Then choose **Administration →
-Maintenance → Clear cache** in the studio or restart the server. The core never
-overwrites existing brick folders.
-
-`tonkago extensions reload` checks the manifests from the command line, for
-example in a deployment. It does not change a running server.
+They are yours from then on: change them as you like. `tonkago bricks update` brings
+new versions of the bricks that you did not change, and tells you about the others.
 
 The template needs an area where editors insert the bricks:
 
